@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "module": "sentences",
+  "locale": "es",
+  "revision": 1,
+  "corpus_fingerprint": "41841fbe28dd795b9c6166fa4fd335c4acd88a30b8ba7e5b392f34c5dd97ba1d",
+  "entries": [
+    {
+      "key": "sentences.emotions.emotions_001.caption",
+      "source_text": "Mi weelaama",
+      "translation": "Tengo hambre"
+    },
+    {
+      "key": "sentences.emotions.emotions_002.caption",
+      "source_text": "Mi do nawni",
+      "translation": "Estoy enfermo"
+    },
+    {
+      "key": "sentences.emotions.title",
+      "source_text": "So'ugol",
+      "translation": "Las emociones"
+    },
+    {
+      "key": "sentences.family.family_001.caption",
+      "source_text": "Neene an",
+      "translation": "Mi madre"
+    },
+    {
+      "key": "sentences.family.family_002.caption",
+      "source_text": "Baaben an",
+      "translation": "Mi padre"
+    },
+    {
+      "key": "sentences.family.family_003.caption",
+      "source_text": "Kotoo an",
+      "translation": "Mi hermano mayor"
+    },
+    {
+      "key": "sentences.family.title",
+      "source_text": "Beynguure",
+      "translation": "La familia"
+    },
+    {
+      "key": "sentences.politeness.politeness_001.caption",
+      "source_text": "Jaaraama",
+      "translation": "Muchas gracias"
+    },
+    {
+      "key": "sentences.politeness.politeness_002.caption",
+      "source_text": "O'oowo, mi do yahude",
+      "translation": "Adiós, me voy"
+    },
+    {
+      "key": "sentences.politeness.title",
+      "source_text": "Needi",
+      "translation": "La cortesía"
+    }
+  ]
+}

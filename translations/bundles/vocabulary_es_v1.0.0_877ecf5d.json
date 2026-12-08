@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "module": "vocabulary",
+  "locale": "es",
+  "revision": 1,
+  "corpus_fingerprint": "20cf1d8fbd2a24aea03a839121a3a6fc33ce75a4d808b5925eb5c505af195305",
+  "entries": [
+    {
+      "key": "vocabulary.animals.chameleon.label",
+      "source_text": "Dooñorgal",
+      "translation": "Camaleón"
+    },
+    {
+      "key": "vocabulary.animals.giraffe.label",
+      "source_text": "Kemmbaari",
+      "translation": "Jirafa"
+    },
+    {
+      "key": "vocabulary.animals.lion.label",
+      "source_text": "Ngayuuri",
+      "translation": "León"
+    },
+    {
+      "key": "vocabulary.animals.title",
+      "source_text": "Kuule",
+      "translation": "Animales"
+    },
+    {
+      "key": "vocabulary.body.eye.label",
+      "source_text": "Yitere",
+      "translation": "Ojo"
+    },
+    {
+      "key": "vocabulary.body.title",
+      "source_text": "Banndu",
+      "translation": "Cuerpo humano"
+    },
+    {
+      "key": "vocabulary.fruits.orange.label",
+      "source_text": "Leemunne",
+      "translation": "Naranja"
+    },
+    {
+      "key": "vocabulary.fruits.title",
+      "source_text": "Bibbe-ledde",
+      "translation": "Frutas"
+    },
+    {
+      "key": "vocabulary.house.door.label",
+      "source_text": "Damal",
+      "translation": "Puerta"
+    },
+    {
+      "key": "vocabulary.house.house.label",
+      "source_text": "Suudu",
+      "translation": "Casa"
+    },
+    {
+      "key": "vocabulary.house.title",
+      "source_text": "Suudu",
+      "translation": "Casa"
+    },
+    {
+      "key": "vocabulary.nature.clouds.label",
+      "source_text": "Duule",
+      "translation": "Nubes"
+    },
+    {
+      "key": "vocabulary.nature.title",
+      "source_text": "Huundari",
+      "translation": "Naturaleza"
+    },
+    {
+      "key": "vocabulary.nature.tree.label",
+      "source_text": "Leggal",
+      "translation": "Árbol"
+    },
+    {
+      "key": "vocabulary.vegetables.cucumber.label",
+      "source_text": "Kaakummboosi",
+      "translation": "Pepino"
+    },
+    {
+      "key": "vocabulary.vegetables.onion.label",
+      "source_text": "Basalle",
+      "translation": "Cebolla"
+    },
+    {
+      "key": "vocabulary.vegetables.title",
+      "source_text": "Maafeeji",
+      "translation": "Verduras"
+    }
+  ]
+}

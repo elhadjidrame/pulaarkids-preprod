@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "revision": 4,
+  "updated_at": "2026-12-08T16:40:00Z",
+  "languages": [
+    {
+      "locale": "fr",
+      "native_name": "Français",
+      "native_subtitle": "Pulaar et français",
+      "badge_code": "FR",
+      "direction": "ltr",
+      "order": 10,
+      "ui_bundle": {
+        "schema_version": 1,
+        "version": "1.0.0",
+        "revision": 1,
+        "url": "/translations/ui/ui_fr_v1.0.0_9d3c15d7.json",
+        "size_bytes": 3792,
+        "checksum": "9d3c15d7ef90ea5fd7b5eedc337bbf32fd5a81e7f4b4a92d6d93a0e165d79fec"
+      }
+    },
+    {
+      "locale": "es",
+      "native_name": "Español",
+      "native_subtitle": "Pulaar y español",
+      "badge_code": "ES",
+      "direction": "ltr",
+      "order": 20,
+      "ui_bundle": {
+        "schema_version": 1,
+        "version": "1.0.0",
+        "revision": 1,
+        "url": "/translations/ui/ui_es_v1.0.0_88556ed4.json",
+        "size_bytes": 3638,
+        "checksum": "88556ed4da760aec7c181713c862ea41b1a5aa9dcaaee25f9f8dbc67db07c606"
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "module": "vocabulary",
+      "locale": "fr",
+      "version": "1.1",
+      "revision": 2,
+      "url": "/translations/bundles/vocabulary_fr_v1.1.json",
+      "size_bytes": 2249,
+      "checksum": "1a76bc68cc1d1026bd6bb7e8d6712b2467caeeab45fd040e91be466875f99b0e",
+      "corpus_fingerprint": "20cf1d8fbd2a24aea03a839121a3a6fc33ce75a4d808b5925eb5c505af195305",
+      "entries_count": 17
+    },
+    {
+      "module": "sentences",
+      "locale": "fr",
+      "version": "1.2",
+      "revision": 3,
+      "url": "/translations/bundles/sentences_fr_v1.2_8136e568.json",
+      "size_bytes": 1552,
+      "checksum": "8136e5685dfb0e1d63a993791e7c8db4f40d8e1cd20ea79ccd16ea2a172c80fb",
+      "corpus_fingerprint": "41841fbe28dd795b9c6166fa4fd335c4acd88a30b8ba7e5b392f34c5dd97ba1d",
+      "entries_count": 10
+    },
+    {
+      "module": "vocabulary",
+      "locale": "es",
+      "version": "1.0.0",
+      "revision": 1,
+      "url": "/translations/bundles/vocabulary_es_v1.0.0_877ecf5d.json",
+      "size_bytes": 2250,
+      "checksum": "877ecf5df9e8c2a4dde7c953b8e94c73930562b2df360b24cabd325b4f1fdf24",
+      "corpus_fingerprint": "20cf1d8fbd2a24aea03a839121a3a6fc33ce75a4d808b5925eb5c505af195305",
+      "entries_count": 17
+    },
+    {
+      "module": "sentences",
+      "locale": "es",
+      "version": "1.0.0",
+      "revision": 1,
+      "url": "/translations/bundles/sentences_es_v1.0.0_d7279658.json",
+      "size_bytes": 1544,
+      "checksum": "d72796586052a47f39d5fba43344fcd9c7d74bf6a57f7b952f1792eecb6aca9e",
+      "corpus_fingerprint": "41841fbe28dd795b9c6166fa4fd335c4acd88a30b8ba7e5b392f34c5dd97ba1d",
+      "entries_count": 10
+    }
+  ]
+}
