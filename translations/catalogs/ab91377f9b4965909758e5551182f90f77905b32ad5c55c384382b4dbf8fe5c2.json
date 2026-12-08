@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "revision": 3,
+  "updated_at": "2026-12-08T16:05:00Z",
+  "bundles": [
+    {
+      "module": "vocabulary",
+      "locale": "fr",
+      "version": "1.1",
+      "revision": 2,
+      "url": "/translations/bundles/vocabulary_fr_v1.1.json",
+      "size_bytes": 2249,
+      "checksum": "1a76bc68cc1d1026bd6bb7e8d6712b2467caeeab45fd040e91be466875f99b0e",
+      "corpus_fingerprint": "20cf1d8fbd2a24aea03a839121a3a6fc33ce75a4d808b5925eb5c505af195305",
+      "entries_count": 17
+    },
+    {
+      "module": "sentences",
+      "locale": "fr",
+      "version": "1.2",
+      "revision": 3,
+      "url": "/translations/bundles/sentences_fr_v1.2_8136e568.json",
+      "size_bytes": 1552,
+      "checksum": "8136e5685dfb0e1d63a993791e7c8db4f40d8e1cd20ea79ccd16ea2a172c80fb",
+      "corpus_fingerprint": "41841fbe28dd795b9c6166fa4fd335c4acd88a30b8ba7e5b392f34c5dd97ba1d",
+      "entries_count": 10
+    }
+  ]
+}
